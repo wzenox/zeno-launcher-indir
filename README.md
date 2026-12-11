@@ -43,7 +43,7 @@ Launcher seni adım adım götürür: oyun penceresini LIVE Studio'ya ekle, yay�
 
 | | |
 |---|---|
-| ![Lisans ekranı](gorsel/lisans.png) | ![Oyun kütüphanesi](gorsel/kutuphane.png) |
+| ![Lisans ekranı](gorsel/lisans-2.png) | ![Oyun kütüphanesi](gorsel/kutuphane.png) |
 | ![Oyun başlatma paneli](gorsel/panel.png) | |
 
 ## Gerekenler
