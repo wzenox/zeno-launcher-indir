@@ -2,12 +2,12 @@
 
 Sürüm 1.0 · 25.11.2026
 
-Telif hakkı © 2026 Furkan Cavlak. Tüm hakları saklıdır.
+Telif hakkı © 2026 Zeno Store. Tüm hakları saklıdır.
 
 Bu lisans Zeno Launcher programını ve onunla inen oyunları kapsar: kod, görsel, ses, 3B model ve metinlerin hepsi
 (aşağıda "Yazılım"). Yazılım'ı indiren, kuran ya da çalıştıran herkes bu şartları kabul etmiş olur.
 
-Yazılım açık kaynak değildir. Ücretsiz kullanılır; sahibi Furkan Cavlak'tır.
+Yazılım açık kaynak değildir. Ücretsiz kullanılır; sahibi Zeno Store'dur.
 
 ## Serbest olanlar
 
@@ -20,16 +20,16 @@ Yazılım açık kaynak değildir. Ücretsiz kullanılır; sahibi Furkan Cavlak'
 
 ## Yasak olanlar
 
-Furkan Cavlak'ın yazılı izni olmadan:
+Zeno Store'un yazılı izni olmadan:
 
 1. **Kopyalamak ve türetmek.** Yazılım'ın kodunu, görsellerini, seslerini, modellerini ya da bunların parçalarını başka
    bir oyunda, programda ya da sitede kullanmak; Yazılım'ı değiştirmek; ondan yeni bir oyun ya da ürün türetmek.
 2. **Sahiplenmek.** Yazılım'ı ya da bir oyunu "ben yaptım", "benim sistemim" diye sunmak; adını değiştirerek sunmak;
-   Furkan Cavlak adını, imzasını ya da bu lisansı kaldırmak, gizlemek.
+   Zeno Store adını, imzasını ya da bu lisansı kaldırmak, gizlemek.
 3. **Yeniden dağıtmak.** Yazılım'ı başka bir yerden indirmeye sunmak, paketleyip paylaşmak, satmak, kiralamak, bir
    ücretin ya da üyeliğin parçası yapmak. İndirme adresi yalnız resmi sayfadır.
 4. **Üzerinden içerik üretmek.** Yazılım'ı kendi yaptığın işmiş gibi tanıtan, nasıl kopyalanacağını ya da kendi adınla
-   nasıl kurulacağını anlatan video, gönderi, eğitim ya da kurs hazırlamak; Furkan Cavlak'ın videolarını,
+   nasıl kurulacağını anlatan video, gönderi, eğitim ya da kurs hazırlamak; Zeno Store'un videolarını,
    görüntülerini ya da anlatımını alıp yeniden yayınlamak.
 5. **İçini açıp almak.** Yazılım'ın dosyalarını yukarıdaki yasak işler için ayıklamak, çözmek, tersine mühendislik
    yapmak.
@@ -37,7 +37,7 @@ Furkan Cavlak'ın yazılı izni olmadan:
 ## Tanıtım ve inceleme
 
 Yazılım'ı kullandığını gösteren inceleme, tanıtım ya da oynayış videosu çekebilirsin. Şartı kaynağı açıkça
-göstermektir: **Zeno Launcher · Furkan Cavlak · youtube.com/@furkancavlak**
+göstermektir: **Zeno Launcher · Zeno Store**
 
 ## Başkalarının bileşenleri
 
@@ -51,14 +51,14 @@ hakları kısıtlamaz.
   desteklenmemiştir.
 - Yazılım, TikTok'un yayınını ya da hesabını kısıtlamayacağını garanti etmez. Yayınında kullandığın araçlardan ve
   TikTok kurallarına uymaktan sen sorumlusun.
-- Yayının kısıtlanması, hesabın askıya alınması ya da kapatılması dahil hiçbir sonuçtan Furkan Cavlak sorumlu
+- Yayının kısıtlanması, hesabın askıya alınması ya da kapatılması dahil hiçbir sonuçtan Zeno Store sorumlu
   tutulamaz.
 - Yazılım'la gelir, izleyici ya da hediye artışı sağlanacağı vaat edilmez.
 
 ## Garanti ve sorumluluk
 
 Yazılım "olduğu gibi" verilir; hiçbir garanti verilmez. Yasanın izin verdiği ölçüde, kullanımından doğan zarardan
-Furkan Cavlak sorumlu tutulamaz.
+Zeno Store sorumlu tutulamaz.
 
 ## İznin sona ermesi
 
@@ -67,4 +67,4 @@ Bu şartlardan birini çiğneyenin kullanım izni kendiliğinden sona erer; Yaz�
 
 ## İzin istemek
 
-Burada yazanın dışında bir kullanım için: bilgi@furkancavlak.com
+Burada yazanın dışında bir kullanım için Zeno Store ile iletişime geç.

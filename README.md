@@ -93,4 +93,4 @@ sahiplenmek ve başka yerden dağıtmak yasaktır. Tam metin: [LISANS.md](LISANS
 
 ---
 
-Furkan Cavlak · [youtube.com/@furkancavlak](https://youtube.com/@furkancavlak) · [x.com/furkancavlakcom](https://x.com/furkancavlakcom)
+Zeno Store
