@@ -1,0 +1,40 @@
+{
+  "sema": 1,
+  "yayinZamani": "2026-12-11T15:00:00Z",
+  "enAzLauncher": "2.0.0",
+  "launcher": {
+    "sonSurum": "2.0.0",
+    "notlar": [
+      "Yeni arayüz: sol ikon çubuğu, afişli hero, hediye etki kartları ve hazırlık paneli.",
+      "ZENOSTORE kızıl/glitch teması.",
+      "Stok (ömür boyu) lisans anahtarı desteği.",
+      "İlk açıldığı bilgisayara bağlanan lisans doğrulaması."
+    ],
+    "kurucu": {
+      "url": "https://github.com/wzenox/zeno-launcher-indir/releases/download/launcher-2.0.0/ZenoLauncher.zip",
+      "boyut": 92271323
+    }
+  },
+  "oyunlar": [
+    {
+      "id": "halay",
+      "ad": "Mendil Kimde?",
+      "kisa": "Yorum yazan halaya girer, en çok hediye atan mendili alır."
+    },
+    {
+      "id": "konvoy",
+      "ad": "Gelin Konvoyu",
+      "kisa": "İzleyici arabasıyla konvoya katılır, en çok hediye atanın arabası gelin arabası olur."
+    },
+    {
+      "id": "konvoy-3b",
+      "ad": "Gelin Konvoyu 3B",
+      "kisa": "Aynı konvoy, kamera canlı yayın rejisi gibi çekimden çekime geçer."
+    },
+    {
+      "id": "vur-duzelsin",
+      "ad": "Vur Düzelsin!",
+      "kisa": "Bozuk televizyonun başına toplanılır, hediye atan vurup görüntüyü düzeltir."
+    }
+  ]
+}
